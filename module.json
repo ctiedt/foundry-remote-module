@@ -1,0 +1,16 @@
+{
+  "id": "foundry-remote",
+  "title": "Foundry Remote",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>Remote control for various FoundryVTT features</p>",
+  "flags": {
+    "canUpload": true
+  },
+  "scripts": [
+    "scripts/remote.js"
+  ]
+}
